@@ -1,3 +1,8 @@
+<!-- ks-suite:managed:start -->
+<!-- Auto-synced from KS-Suite. Read ../AGENTS.md (suite root) for universal rules and .claude/targets.json (this repo) for the target workers of ks-beam. -->
+<!-- Wrap builds with ../scripts/quiet-build.sh (16 GB RAM build lock) and keep tests XML/ARIA-first. -->
+<!-- ks-suite:managed:end -->
+
 # ks-beam
 
 Part of KS-Suite; the suite-wide rules in the workspace `CLAUDE.md` apply. Casts videos, music and photos from an Android phone, Windows or macOS to TVs and projectors over DLNA / UPnP. Package `com.ks.beam`.
